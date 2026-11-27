@@ -153,21 +153,13 @@ El programa muestra en pantalla el valor numérico, el valor exacto y el error a
 Para obtener el proyecto desde GitHub, abrir una terminal y ejecutar:
 
 ```bash
-git clone URL_DEL_REPOSITORIO
+git clone [https://github.com/javier24viper/resolucion_numerica_EDOs.git]
 ```
 
 Después entrar al directorio:
 
 ```bash
-cd NOMBRE_DEL_REPOSITORIO
-```
-
-> Sustituir `URL_DEL_REPOSITORIO` por la URL del repositorio de GitHub.
-
-Por ejemplo:
-
-```bash
-git clone https://github.com/USUARIO/metodos-numericos.git
+cd [resolucion_numerica_EDOs]
 ```
 
 y posteriormente:
